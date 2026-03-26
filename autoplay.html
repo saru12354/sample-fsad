@@ -1,0 +1,55 @@
+Autoplay audio
+The autoplay attribute is used to automatically begin playback of the audio file whenever the URL of the webpage is loaded.
+<!DOCTYPE html>
+<html>
+<body>
+    <audio controls autoplay>
+        <source src=
+"https://media.geeksforgeeks.org/wp-content/uploads/20230524142525/gfg_offline_classes_en.mp3"
+                type="audio/mp3">
+        <source src=
+"https://media.geeksforgeeks.org/wp-content/uploads/20220913101124/audiosample.ogg"
+                type="audio/mp3">
+    </audio>
+</body>
+</html>
+Muted Audio
+The muted attribute specifies that the audio should be muted on the webpage.
+<!DOCTYPE html>
+<html>
+<body>
+    <audio controls muted>
+        <source src=
+"https://media.geeksforgeeks.org/wp-content/uploads/20230524142525/gfg_offline_classes_en.mp3"
+                type="audio/mp3">
+        <source src=
+"https://media.geeksforgeeks.org/wp-content/uploads/20220913101124/audiosample.ogg"
+                type="audio/mp3">
+    </audio>
+</body>
+</html>
+Audio with Multiple Src
+Multiple sources of audios are specified so that if the browser is unable to play the first source, then it will automatically jump to the second source and try to play it.
+<!DOCTYPE html>
+<html>
+<body>
+    <audio controls autoplay>
+        <source src="test.mp3" type="audio/mp3">
+        <source src="test.ogg" type="audio/ogg">
+        <source src=
+"https://media.geeksforgeeks.org/wp-content/uploads/20230524142525/gfg_offline_classes_en.mp3" 
+                type="audio/mp3">
+    </audio>
+</body>
+</html>
+Add audio using "Embed" tag
+Adding audios to a webpage using the "embed" tag is an old technique. This method does work, but is comparatively less efficient than the other methods. The user must have a plugin like MIDI or QuickTime because the embed tag requires a plugin for support.
+<!DOCTYPE html>
+<html>
+<body>
+    <embed src=
+"https://media.geeksforgeeks.org/wp-content/uploads/20230524142525/gfg_offline_classes_en.mp3"
+           width="600" height="200" 
+           autoplay="true" loop="true">
+</body>
+</html>

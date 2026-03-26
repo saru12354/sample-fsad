@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College ERP System</title>
+</head>
+<body>
+    <h1 align="center">Welcome to College ERP System</h1>
+    <hr>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#student">Student Registration</a></li>
+            <li><a href="#faculty">Faculty Registration</a></li>
+            <li><a href="#course">Course Management</a></li>
+        </ul>
+    </nav>
+    <hr>
+
+    <!-- Student Form -->
+    <h2 id="student">Student Registration</h2>
+    <form>
+        Name: <input type="text" name="sname"><br><br>
+        Roll No: <input type="text" name="roll"><br><br>
+        Department: 
+        <select name="dept">
+            <option value="cse">CSE</option>
+            <option value="ece">ECE</option>
+            <option value="eee">EEE</option>
+            <option value="mech">MECH</option>
+        </select><br><br>
+        Email: <input type="email" name="email"><br><br>
+        <input type="submit" value="Register Student">
+    </form>
+
+    <hr>
+
+    <!-- Faculty Form -->
+    <h2 id="faculty">Faculty Registration</h2>
+    <form>
+        Name: <input type="text" name="fname"><br><br>
+        ID: <input type="text" name="fid"><br><br>
+        Subject: <input type="text" name="subject"><br><br>
+        Email: <input type="email" name="femail"><br><br>
+        <input type="submit" value="Register Faculty">
+    </form>
+
+    <hr>
+
+    <!-- Course Form -->
+    <h2 id="course">Course Management</h2>
+    <form>
+        Course Code: <input type="text" name="ccode"><br><br>
+        Course Name: <input type="text" name="cname"><br><br>
+        Credits: <input type="number" name="credits" min="1" max="6"><br><br>
+        <input type="submit" value="Add Course">
+    </form>
+
+    <hr>
+    <footer align="center">
+        <p>&copy; 2025 College ERP System</p>
+    </footer>
+</body>
+</html>

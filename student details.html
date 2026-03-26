@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Preference Form</title>
+</head>
+<body>
+    <h2>Student Information & Preferences</h2>
+    <form action="/submit-preferences" method="post">
+
+        <!-- Option 1: CRT or Non-CRT -->
+        <label>Are you opting for CRT (Campus Recruitment Training)?</label><br>
+        <input type="radio" name="crt" value="CRT" required> CRT<br>
+        <input type="radio" name="crt" value="Non-CRT"> Non-CRT<br><br>
+
+        <!-- Option 2: Day Scholar or Hosteller -->
+        <label>Accommodation Status:</label><br>
+        <input type="radio" name="accommodation" value="Day Scholar" required> Day Scholar<br>
+        <input type="radio" name="accommodation" value="Hosteller"> Hosteller<br><br>
+
+        <!-- Option 3: Feedback about hostel -->
+        <label>Feedback about Hostel (if any):</label><br>
+        <textarea name="hostel_feedback" rows="5" cols="40" placeholder="Write your feedback here..."></textarea><br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+</body>
+</html>

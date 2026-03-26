@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Airline Reservation System</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #e8f0fe;
+      padding: 20px;
+    }
+
+    .container {
+      background-color: white;
+      padding: 30px;
+      max-width: 500px;
+      margin: auto;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+
+    h2 {
+      text-align: center;
+      color: #333;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 20px;
+      background-color: #007bff;
+      color: white;
+      border: none;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    button:hover {
+      background-color: #0056b3;
+    }
+
+    .confirmation {
+      margin-top: 20px;
+      background: #dff0d8;
+      color: #3c763d;
+      padding: 15px;
+      border-radius: 5px;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Airline Reservation System</h2>
+
+    <label for="name">Passenger Name:</label>
+    <input type="text" id="name" placeholder="Enter full name">
+
+    <label for="email">Email Address:</label>
+    <input type="text" id="email" placeholder="Enter email">
+
+    <label for="airline">Select Airline:</label>
+    <select id="airline">
+      <option value="">--Choose Airline--</option>
+      <option value="Air Canada">Air Canada</option>
+      <option value="USAir">USAir</option>
+      <option value="Brit Air">Brit Air</option>
+      <option value="Air France">Air France</option>
+      <option value="Luft Air">Luft Air</option>
+      <option value="Ital Air">Ital Air</option>
+    </select>
+
+    <label for="from">From City:</label>
+    <input type="text" id="from" placeholder="e.g., New York">
+
+    <label for="to">To City:</label>
+    <input type="text" id="to" placeholder="e.g., Toronto">
+
+    <label for="date">Departure Date:</label>
+    <input type="date" id="date">
+
+    <button onclick="bookTicket()">Book Flight</button>
+
+    <div class="confirmation" id="confirmationBox"></div>
+  </div>
+
+  <script>
+    function bookTicket() {
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+      const airline = document.getElementById('airline').value;
+      const from = document.getElementById('from').value;
+      const to = document.getElementById('to').value;
+      const date = document.getElementById('date').value;
+
+      if (!name || !email || !airline || !from || !to || !date) {
+        alert("Please fill in all fields.");
+        return;
+      }
+
+      const confirmation = `
+        <strong>Booking Confirmed!</strong><br><br>
+        Passenger: ${name}<br>
+        Email: ${email}<br>
+        Airline: ${airline}<br>
+        Route: ${from} → ${to}<br>
+        Departure Date: ${date}
+      `;
+
+      document.getElementById('confirmationBox').innerHTML = confirmation;
+      document.getElementById('confirmationBox').style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
